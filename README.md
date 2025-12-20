@@ -1,6 +1,8 @@
 <!-- Profile header -->
 <h1 align="center">Hi 👋, I'm Yuri</h1>
-<h3 align="center">Full-Stack Developer — React • TypeScript • APIs</h3>
+<h3 align="center">
+Full-Stack Developer • API Architect • Automation-First Thinker
+</h3>
 
 <p align="center">
   <a href="https://github.com/yuri561">
@@ -11,50 +13,78 @@
 ---
 
 ### 🚀 About Me
-- 🔭 Currently building **Vera — Virtual Assistant**
-- 🧩 Recent projects: **Benford Academy**, **DHMS International LLC**
-- 🌱 Leveling up in **React, TypeScript, Node/Express, MySQL**
-- 👯 Open to collaborate with **Impact Team**
-- 💬 Ask me about **REST APIs** (auth, Stripe, integrations)
-- 📫 Reach me: **houbenovep@gmail.com**
-- ⚡ Fun fact: **I like to scream randomly at night**
+
+I’m a **full-stack developer** focused on building **clean APIs, automation tools, and scalable web platforms**.  
+I care a lot about **architecture, separation of concerns, and systems that don’t break when things grow**.
+
+- 🔭 Currently building **AFTER (Automated File Transfer Engine)**  
+- 🌍 Building **Perlica** — a travel & booking platform with API-driven services  
+- 🧠 Strong focus on **backend logic, testing, and API contracts**  
+- 🌱 Leveling up in **FastAPI, system design, and automation workflows**  
+- 👯 Collaborating with **Impact Team** on real-world products  
+- 💬 Ask me about **REST APIs, testing strategies, Stripe, auth, integrations**  
+- 📫 Reach me: **houbenovep@gmail.com**  
+- ⚡ Fun fact: I randomly scream at night (it helps debugging)
+
+---
+
+### 🧩 Featured Projects
+
+#### 🧠 **A.F.T.E.R — Automated File Transfer Engine**
+> Automation-first backend system
+
+- Python + FastAPI microservices
+- Secure file processing & validation
+- Modular service architecture
+- Built with testing and scalability in mind
+
+**Tech:** Python, FastAPI, APIs, Automation
+
+---
+
+#### 🌍 **Perlica**
+> API-driven travel & booking platform
+
+- Currency conversion microservices
+- Translation services (EN ⇄ SW)
+- Clean backend abstraction over third-party APIs
+- Frontend-ready API contracts
+
+**Tech:** FastAPI, REST APIs, Python, React, TypeScript
+
+---
+
+#### 🎓 **Benford Academy**
+> Education & training platform
+
+- Structured content delivery
+- API-backed architecture
+- Clean frontend + backend separation
+
+**Tech:** React, Node.js, APIs
+
+---
+
+#### 🛍 **DHMS International LLC**
+> Business & e-commerce platform
+
+- Payment integrations (Stripe)
+- User flows & backend logic
+- Real-world production constraints
+
+**Tech:** Stripe, APIs, Node.js
 
 ---
 
 ### 🧰 Tech Stack
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=222" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Tailwind-38B2AC?logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-000000?logo=express&logoColor=white" alt="Express" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Qt-41CD52?logo=qt&logoColor=white" alt="Qt" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=222" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Render-46E3B7?logo=render&logoColor=222" alt="Render" />
-  <img src="https://img.shields.io/badge/Stripe-626CD9?logo=stripe&logoColor=white" alt="Stripe" />
-</p>
-
----
-
-### 📊 GitHub Stats
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yuri561&show_icons=true&theme=transparent" alt="Yuri's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=yuri561&layout=compact&theme=transparent" alt="Top languages" />
-</p>
 
 <p>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=yuri561&theme=transparent" alt="GitHub Streak" />
-</p>
-
----
+  <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=222" />
+  <img src="https://img.shields.io/badge/Tailwind-38B2AC?logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-377
 
 ### 🤝 Connect with Me
 <p>
